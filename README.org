@@ -4,6 +4,6 @@ Binstruct is a feature-rich declarative binary parsing/emitting library for Comm
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/bohonghuang/binstruct.git          |
-| commit  | 23012e5                                                    |
+| commit  | f5c4db6                                                    |
 | systems | binstruct                                                 |
 |---------+------------------------------------------------------------|
